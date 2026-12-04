@@ -75,6 +75,12 @@ It is especially useful for:
 | Erik Brynjolfsson, Daniel Rock, Chad Syverson | *The Productivity J-Curve: How Intangibles Complement General Purpose Technologies* | *American Economic Journal: Macroeconomics* | 2021 | [Open](https://www.openicpsr.org/openicpsr/project/117947/version/V1/view) |
 | Joel Stiebale, Jens Suedekum, Nicole Woessner | *Robots and the rise of European superstar firms* | *International Journal of Industrial Organization* | 2024 | [Open](https://doi.org/10.5281/zenodo.11609254) |
 
+## Conference Contributions
+
+### NBER – Fall 2026
+
+- Einav, Liran and Chad Syverson (2026). **Markups Panel** [Replication Package (ZIP)](https://github.com/uchicago-econ-io/Production-Function/releases/download/Einav_Syverson_2026/Einav_Syverson_2026_markups.zip) | [Conference Program](https://www.nber.org/conferences/production-function-estimation-and-its-applications-industries-fall-2026)
+
 ## Additional Information
 
 Our private repository contains additional code and datasets from research papers related to **production functions**.  
