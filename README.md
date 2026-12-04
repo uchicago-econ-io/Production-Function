@@ -81,6 +81,7 @@ It is especially useful for:
 
 - Einav, Liran and Chad Syverson (2026). **Markups Panel** [Replication Package (ZIP)](https://github.com/uchicago-econ-io/Production-Function/releases/download/Einav_Syverson_2026/Einav_Syverson_2026_markups.zip) | [Conference Program](https://www.nber.org/conferences/production-function-estimation-and-its-applications-industries-fall-2026)
 
+
 ## Additional Information
 
 Our private repository contains additional code and datasets from research papers related to **production functions**.  
